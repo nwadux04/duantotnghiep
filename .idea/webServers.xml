@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="ba7afb5a-a27a-49a8-83dc-4d8904e624ad" name="bookshoop">
+        <fileTransfer mountedRoot="D:\source\deploy" accessType="MOUNT" port="0" />
+      </webServer>
+    </option>
+  </component>
+</project>
